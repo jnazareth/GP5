@@ -25,9 +25,29 @@ git checkout -b feature/inital-branch
 git add .
 git commit -m "baseline branch"
 
-git push -u origin feature/add-java-setup
+git remote add origin https://github.com/jnazareth/GP5.git
+git remote set-url origin https://github.com/jnazareth/GP5.git
 
-/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr create --base main --head feature/add-java-setup --title "Add initial Java project setup" --body "Adds the initial Java project files."
+git push -u origin feature/inital-branch
+		Enumerating objects: 180, done.
+		Counting objects: 100% (180/180), done.
+		Delta compression using up to 12 threads
+		Compressing objects: 100% (163/163), done.
+		Writing objects: 100% (180/180), 72.16 KiB | 648.00 KiB/s, done.
+		Total 180 (delta 9), reused 0 (delta 0), pack-reused 0 (from 0)
+		remote: Resolving deltas: 100% (9/9), done.
+		remote:
+		remote: Create a pull request for 'feature/inital-branch' on GitHub by visiting:
+		remote:      https://github.com/jnazareth/GP5/pull/new/feature/inital-branch
+		remote:
+		To https://github.com/jnazareth/GP5.git
+		 * [new branch]      feature/inital-branch -> feature/inital-branch
+		branch 'feature/inital-branch' set up to track 'origin/feature/inital-branch'.
+
+
+
+
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr create --base main --head feature/inital-branch --title "Add baseline branch" --body "Adds the baseline project files."
 
 /c/'Program Files'/'GitHub CLI'/bin/gh.exe pr merge --squash --delete-branch
 
