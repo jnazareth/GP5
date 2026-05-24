@@ -1,0 +1,5 @@
+date,category,subCategory,description,account,transactionType,is_Hidden,amount,from,to,group,action
+Sun 02.Feb,Shopping,Shopping,Mountain Warehouse,Citi Double Cash Card-1351,Expenses,No,-80,jn,"jn, gd",g.birthday,"jn (*:self), gd (*:self), g.birthday (*:group)"
+Mon 02.Feb,Shopping,Shopping,AMAZON,Capital One Miles,Expenses,No,-60,gd,jn,g.birthday,
+Sat 07.Feb,Shopping,Shopping,Campgaw Ski Area,Citi Double Cash Card-1351,Expenses,No,-52,jn,"jn:30, gd:22",g.birthday,
+Wed 04.Feb,Food,Restaurants/Dining,UBER PAYMENTS UK DES IAT PAYPAL INDN JOHN NAZARETH CO IAT PMT INFO WEB,Citi Double Cash Card-1351,Expenses,No,-40,jn,"jn, gd",g.birthday,

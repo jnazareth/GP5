@@ -1,0 +1,6 @@
+java -jar ../target/gp5.0.0.jar feb.ffv2.csv -x -Pdir=out -Fjson=false
+
+java -jar ../target/gp5.0.0.jar build --json feb.ffv2.csv
+java -jar ../target/gp5.0.0.jar build feb.ffv2.csv
+
+java -jar ../../GP2/target/gp4.1.0.jar feb.ffv2.csv -x -Pdir=out -Fjson=false

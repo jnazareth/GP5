@@ -1,0 +1,36 @@
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr create
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr diff
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr merge
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe status
+
+git add . ':!*.xlsx' ':!*.csv'
+$ git ls-files
+$ git add src/main/java/GP2/account/ffv2.java
+$ git branch -vv
+$ git switch FFV2-refactor
+$ git commit -m "FFV2 refactored"
+
+
+
+________________
+git init
+git branch -M main
+
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe auth login
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe auth status
+
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe repo create GP5 --public --source=. --remote=origin --push
+git checkout -b feature/inital-branch
+
+git add .
+git commit -m "baseline branch"
+
+git push -u origin feature/add-java-setup
+
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr create --base main --head feature/add-java-setup --title "Add initial Java project setup" --body "Adds the initial Java project files."
+
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr merge --squash --delete-branch
+
+git checkout main
+git pull origin main
+For team projects, the safest default is usually gh pr merge --squash --delete-branch, because it keeps main history cleaner.
