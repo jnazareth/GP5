@@ -25,6 +25,7 @@ git checkout -b feature/inital-branch
 git add .
 git commit -m "baseline branch"
 
+<<<<<<< HEAD
 git remote add origin https://github.com/jnazareth/GP5.git
 git remote set-url origin https://github.com/jnazareth/GP5.git
 
@@ -48,6 +49,11 @@ git push -u origin feature/inital-branch
 
 
 /c/'Program Files'/'GitHub CLI'/bin/gh.exe pr create --base main --head feature/inital-branch --title "Add baseline branch" --body "Adds the baseline project files."
+=======
+git push -u origin feature/add-java-setup
+
+/c/'Program Files'/'GitHub CLI'/bin/gh.exe pr create --base main --head feature/add-java-setup --title "Add initial Java project setup" --body "Adds the initial Java project files."
+>>>>>>> f83869e (baseline branch)
 
 /c/'Program Files'/'GitHub CLI'/bin/gh.exe pr merge --squash --delete-branch
 
