@@ -1,0 +1,48 @@
+# Label | command
+# Headers (non-selectable) can be written as:
+#   [Build & Test]
+#   --- Deploy ---
+#   ## Utilities
+#
+# --- Launch menu --------
+# py ../../bin/BashMenu.py
+# py ~/'OneDrive - Broadridge Financial Solutions, Inc'/personal/documents/budget/mint/bin/BashMenu.py
+
+# --- preparation -------------------------------------------------------------
+#                                       -- strings to be replaced -------------
+# 1. replace [month]: 			feb
+# 2. replace exported [file name]:	Transactions_Feb-28-2026 at 8.15.31 AM
+# 3. replace reformatted FFV2 [file]: 	transactions.ffv2.28.csv
+# -----------------------------------------------------------------------------
+
+[List Directory]
+List Dir | ls -lpth
+List Out Dir | ls -lpth ./out
+---separator---
+--- View Transactions ---
+Open Month CSV | start feb.ffv2.csv
+---separator---
+--- 1] Reformat File ---
+Reformat FFV2 | java -cp ../../bin formatFFV2 out/'Transactions_Feb-28-2026 at 8.15.31 AM'.csv out/transactions.ffv2.28.csv
+Open Reformatted CSV | /c/'Program Files'/TextPad/TextPad.exe -u out/transactions.ffv2.28.csv
+
+--- 2] Build Month ---
+Build Month XLS (non-json) | java -jar ../target/gp5.0.0.jar feb.ffv2.csv -x -Pdir=out -Fjson=false
+Build Month XLS (json) | java -jar ../target/gp5.0.0.jar feb.ffv2.csv -x -Pdir=out -Fjson=true
+Open Month XLS | start feb.ffv2.csv.xlsx
+
+# --- 2] Build Test Month ---
+# Build Test Month XLS | java -jar ../target/gp5.0.0.jar feb.test.ffv2.csv -x -Pdir=out -Fjson=true
+# Open Test Month XLS | start feb.test.ffv2.csv.xlsx
+
+--- 3] Update Annual ---
+Update Annual XLS | java -jar ../../bin/gpTemplate.jar feb.ffv2.csv.xlsx ../../../annuals/2026/'Annual 2026'.xlsx
+Open Annual XLS | explorer 'Annual 2026.xlsx'.lnk
+# alternatively use:
+# start "" "../../../annuals/2026/Annual 2026.xlsx"
+
+--- 4] Clean ---
+Clean | java -jar ../target/gp5.0.0.jar feb.ffv2.csv -Pdir=out -Pclean
+
+---separator---
+Exit |

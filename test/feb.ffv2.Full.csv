@@ -1,0 +1,66 @@
+date,category,subCategory,description,account,transactionType,is_Hidden,amount,from,to,group,action
+Sun 02.Feb,Mortgage,Household Services,SIXTY PROPERTY WEB PMTS,TD CONVENIENCE CHECKING,Expenses,No,-343.89,jn,jn,420.madison,"jn (*:self), gd (*:self), 420.madison (*:group)"
+Sun 02.Feb,Shopping,Shopping,Mountain Warehouse,Citi Double Cash Card-1351,Expenses,No,-77.98,jn,gd,g.birthday,"jn (*:self), gd (*:self), g.birthday (*:group)"
+Sun 02.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-9.2,jn,jn,default,"jn (*:self), gd (*:self), default (*:group)"
+Mon 02.Jan,Home,Mortgage & Rent,UNFCU CKWTH,TD CONVENIENCE CHECKING,Expenses,No,-2620.3,jn,jn,420.madison,
+Mon 02.Jan,Mortgage,Rental Income,ZG YOUR RENTAL RENT L5,TD CONVENIENCE CHECKING,Expenses,No,2950,jn,jn,420.madison,
+Mon 02.Feb,Food,Restaurants/Dining,SQ JOHNS COFFEE SHOP,Capital One Miles,Expenses,No,-10.3,jn,gd,invictus,"jn (*:self), gd (*:self), invictus (*:group)"
+Mon 02.Feb,Shopping,Shopping,AMAZON,Capital One Miles,Expenses,No,-52.98,jn,gd,g.birthday,
+Mon 02.Feb,Auto & transport,Public Transport,NJT BUS,Capital One Miles,Expenses,No,-34.5,jn,gd,invictus,
+Sat 07.Feb,Shopping,Shopping,Campgaw Ski Area,Citi Double Cash Card-1351,Expenses,No,52,jn,gd,g.birthday,
+Tue 03.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-16.37,jn,jn,,
+Tue 03.Feb,Food,Groceries,SHOPRITE LQRS HOBOKEN HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-11.72,jn,jn,,
+Wed 04.Feb,Food,Restaurants/Dining,SINIGUAL NY,Capital One Miles,Expenses,No,-28.6,jn,gd,invictus,
+Wed 04.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-2.79,jn,jn,,
+Wed 04.Feb,Bills & utilities,"Phone, Internet & Cable",TMOBILE PREPD AUTOPY BELLEVUE WA,Citi Double Cash Card-1351,Expenses,No,-15.99,jn,gd,,
+Wed 04.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-4.98,jn,jn,,
+Wed 04.Feb,Auto & transport,Public Transport,MTA NYCT PAYGO NEW YORK NY,Citi Double Cash Card-1351,Expenses,No,-3,jn,gd,invictus,
+Wed 04.Feb,Auto & transport,Public Transport,MTA NYCT PAYGO NEW YORK NY,Citi Double Cash Card-1351,Expenses,No,-3,jn,gd,invictus,
+Wed 04.Feb,Food,Restaurants/Dining,UBER PAYMENTS UK DES IAT PAYPAL INDN JOHN NAZARETH CO IAT PMT INFO WEB,Citi Double Cash Card-1351,Expenses,No,-33.09,jn,gd,g.birthday,
+Wed 04.Feb,Food,Restaurants/Dining,DOMINOS HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-11.98,jn,jn,,
+Wed 04.Feb,Food,Alcohol & Bars,JERSEY CITY BUY RITE JERSEY CITY NJ,Citi Double Cash Card-1351,Expenses,No,-42.62,jn,jn,,
+Thu 05.Feb,Food,Groceries,ALDI NORTH BERGEN NJ,Citi Double Cash Card-1351,Expenses,No,-84.48,jn,jn,,
+Thu 05.Feb,Food,Restaurants/Dining,MCDONALDS JERSEY CITY NJ,Citi Double Cash Card-1351,Expenses,No,-8.31,jn,jn,,
+Fri 06.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-8.17,jn,jn,,
+Sun 08.Feb,Entertainment,Concerts & Events,ZELLE PAYMENT TO MASUMI ONO,BUS COMPLETE CHK,Expenses,No,-78,jn,gd,,
+Sun 08.Feb,Auto & transport,Public Transport,MTA NYCT PAYGO NEW YORK NY,Citi Double Cash Card-1351,Expenses,No,-3,jn,gd,invictus,
+Sun 08.Feb,Food,Restaurants/Dining,JERSEY MIKES ONLINE UC MANASQUAN NJ,Citi Double Cash Card-1351,Expenses,No,-12.64,jn,jn,broadridge.return,"jn (*:self), gd (*:self), broadridge.return (*:group)"
+Mon 09.Feb,Food,Restaurants/Dining,TST BELLOS PUB GRI NEWARK NJ,Citi Double Cash Card-1351,Expenses,No,-44.54,jn,jn,broadridge.return,
+Mon 09.Feb,Food,Restaurants/Dining,TST BELLOS PUB GRI NEWARK NJ,Citi Double Cash Card-1351,Expenses,No,-15.17,jn,jn,broadridge.return,
+Wed 11.Feb,Auto & transport,Public Transport,NJT BUS,Capital One Miles,Expenses,No,-8.2,jn,gd,invictus,
+Wed 11.Feb,Bills & utilities,"Phone, Internet & Cable",NETFLIX.COM LOS GATOS CA,Citi Double Cash Card-1351,Expenses,No,-8.52,jn,jn,,
+Wed 11.Feb,Food,Restaurants/Dining,DOMINOS HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-17.31,jn,jn,,
+Wed 11.Feb,Bills & utilities,"Phone, Internet & Cable",SLING.COM ENGLEWOOD CO,Citi Double Cash Card-1351,Expenses,No,-50.99,jn,jn,,
+Wed 11.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-5.78,jn,jn,,
+Fri 13.Feb,Medical,Medical,PT MOUNT SINAI NEW YORK NY,Citi Double Cash Card-1351,Expenses,No,-263,jn,gd,medical.jill,"jn (*:self), gd (*:self), medical.jill (*:group)"
+Fri 13.Feb,Food,Restaurants/Dining,QDOBA MEXICAN EATS HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-17.06,jn,jn,,
+Fri 13.Feb,Bills & utilities,"Phone, Internet & Cable",OPTIMUM.COM MOBILE BETHPAGE NY,Citi Double Cash Card-1351,Expenses,No,-25.48,jn,gd,,
+Fri 13.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-15.3,jn,jn,,
+Sat 14.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-22.43,jn,jn,,
+Sat 14.Feb,Insurance premium,Home Insurance,AMERICAN STRATEGIC INS ST PETERSBURG FL,Citi Double Cash Card-1351,Expenses,No,-449,jn,jn,home,"jn (*:self), gd (*:self), home (*:group)"
+Sun 15.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-18.22,jn,jn,,
+Sun 15.Feb,Transfers,Credit card payment,CITIBANK CREDIT CARD BILL PAYMENT,Adv Plus Banking - 6965,Transfers,No,-2253.66,jn,jn,,# test comment
+Sun 15.Feb,Transfers,Credit card payment,PAYMENT THANK YOU,Citi Double Cash Card-1351,Transfers,No,2253.66,jn,jn,,#
+Mon 16.Feb,Home,Mortgage,UNFCU ID INDN JOHN NAZARETH CO PPD PMT INFO ONE TIME PAYMENT,Adv Plus Banking - 6965,Expenses,No,-6000,jn,jn,,#
+Mon 16.Feb,Income,Refund,PROGRESSIVE INSURANCE MAYFIELD VLG OH,Citi Double Cash Card-1351,Income,No,13.09,jn,jn,,#
+Wed 18.Feb,Income,Business income,MOBILE DEPOSIT,TD CONVENIENCE CHECKING,Income,No,200,jn,jn,,#
+Wed 18.Feb,Bills & utilities,"Energy, Gas & Electric",PUBLIC SERVICE DES PSEG INDN JOHN NAZARETH CO PPD,Adv Plus Banking - 6965,Expenses,No,-76.3,jn,jn,,
+Wed 18.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-7.78,jn,jn,,
+Thu 19.Feb,Auto & transport,Public Transport,NJT BUS,Capital One Miles,Expenses,No,-8.2,jn,gd,invictus,
+Fri 20.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-3.29,jn,jn,,
+Fri 20.Feb,Food,Restaurants/Dining,MCDONALDS JERSEY CITY NJ,Citi Double Cash Card-1351,Expenses,No,-7.44,jn,jn,,
+Sat 21.Feb,Bills & utilities,"Phone, Internet & Cable",TMOBILE DES PCS,Adv Plus Banking - 6965,Expenses,No,-52.1,jn,jn,,
+Sun 22.Feb,Transfers,Credit card payment,ELECTRONIC PAYMENT,Capital One Miles,Transfers,No,150.98,jn,jn,,#
+Sun 22.Feb,Transfers,Credit card payment,CAPITAL ONE CREDIT CARDS BILL PAYMENT,Adv Plus Banking - 6965,Transfers,No,-150.98,jn,jn,,#
+Sun 22.Feb,Bills & utilities,"Phone, Internet & Cable",OPTIMUM BETHPAGE NY,Citi Double Cash Card-1351,Expenses,No,-70.99,jn,jn,,
+Sun 22.Feb,Income,Refund,MASTERCARDTRANSITOFFER CREDIT NY,Citi Double Cash Card-1351,Income,No,2.5,jn,jn,,#
+Tue 24.Feb,Home,Home Supplies,WALMART.COM,Capital One Miles,Expenses,No,-56.76,jn,jn,,
+Tue 24.Feb,Home,Home Supplies,WALMART.COM,Capital One Miles,Expenses,No,-9.49,jn,jn,,
+Tue 24.Feb,Food,Groceries,SHOPRITE HOBOKEN S HOBOKEN NJ,Citi Double Cash Card-1351,Expenses,No,-10.77,jn,jn,,
+Sat 28.Feb,Bills & utilities,"Phone, Internet & Cable",TMOBILE PREPD AUTOPY BELLEVUE WA,Citi Double Cash Card-1351,Expenses,No,-14.66,jn,gd,invictus,
+Fri 27.Feb,Food,Groceries,ALDI NORTH BERGEN NJ,Citi Double Cash Card-1351,Expenses,No,-64.75,jn,jn,,
+Sat 28.Feb,Home,Home Supplies,WALMART.COM,Capital One Miles,Expenses,No,25,jn,jn,,
+Sat 28.Feb,Food,Groceries,WALMART.COM,Capital One Miles,Expenses,No,-23.86,jn,jn,,
+Sat 28.Feb,Auto & transport,Public Transport,NJT BUS,Capital One Miles,Expenses,No,-8.2,jn,gd,,
+Sat 28.Feb,Home,Home Services,Racklan Vaccum,Citi Double Cash Card-1351,Expenses,No,-174.66,jn,jn,home,
+Sat 28.Feb,Medical,Medical,PT MOUNT SINAI NEW YORK NY,Citi Double Cash Card-1351,Expenses,No,-198.3,jn,jn,medical.john,"jn (*:self), gd (*:self), medical.john (*:group)"
